@@ -28,6 +28,31 @@ function PrintLink({
   );
 }
 
+function ContactItem({
+  label,
+  href,
+  children,
+}: {
+  label: string;
+  href?: string;
+  children: ReactNode;
+}) {
+  const value = href ? (
+    <a href={href} className="text-[#1d4ed8] hover:underline">
+      {children}
+    </a>
+  ) : (
+    <span>{children}</span>
+  );
+
+  return (
+    <span className="inline-flex items-baseline gap-1.5 whitespace-nowrap">
+      <span className="font-medium text-black/45">{label}</span>
+      {value}
+    </span>
+  );
+}
+
 export function PrintCv() {
   return (
     <div className="cv-print min-h-full bg-[oklch(0.97_0.01_90)] text-[oklch(0.22_0.02_250)]">
@@ -54,34 +79,44 @@ export function PrintCv() {
 
       <article className="print-sheet mx-auto bg-white px-8 py-8 text-[12px] leading-[1.4] sm:px-10">
         <header className="border-b-2 border-[oklch(0.42_0.08_230)] pb-3">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <h1 className="font-heading text-3xl tracking-tight">
-                {profile.name}
-              </h1>
-              <p className="mt-1 text-base font-medium text-[oklch(0.42_0.08_230)]">
-                {profile.title}
-              </p>
+          <h1 className="font-heading text-3xl tracking-tight">
+            {profile.name}
+          </h1>
+          <p className="mt-1 text-base font-medium text-[oklch(0.42_0.08_230)]">
+            {profile.title}
+          </p>
+          <div className="mt-3 space-y-1.5 border-t border-black/10 pt-2.5 text-[11px] leading-snug">
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <ContactItem label="Location">{profile.location}</ContactItem>
+              <span className="text-black/20" aria-hidden>
+                |
+              </span>
+              <ContactItem label="Phone" href={profile.phoneHref}>
+                {profile.phoneDisplay}
+              </ContactItem>
+              <span className="text-black/20" aria-hidden>
+                |
+              </span>
+              <ContactItem label="Email" href={`mailto:${profile.email}`}>
+                {profile.email}
+              </ContactItem>
             </div>
-            <div className="max-w-full text-left text-[11px] sm:text-right">
-              <p className="whitespace-nowrap">
-                {profile.location}
-                {" · "}
-                <PrintLink href={profile.phoneHref}>{profile.phone}</PrintLink>
-                {" · "}
-                <PrintLink href={`mailto:${profile.email}`}>
-                  {profile.email}
-                </PrintLink>
-              </p>
-              <p className="whitespace-nowrap">
-                <PrintLink href={profile.linkedin}>
-                  linkedin.com/in/ahmedmahrous3255
-                </PrintLink>
-                {" · "}
-                <PrintLink href={profile.github}>
-                  github.com/Ahmed-Mahrous
-                </PrintLink>
-              </p>
+            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <ContactItem label="Portfolio" href={profile.portfolio}>
+                {profile.portfolioDisplay}
+              </ContactItem>
+              <span className="text-black/20" aria-hidden>
+                |
+              </span>
+              <ContactItem label="LinkedIn" href={profile.linkedin}>
+                {profile.linkedinDisplay}
+              </ContactItem>
+              <span className="text-black/20" aria-hidden>
+                |
+              </span>
+              <ContactItem label="GitHub" href={profile.github}>
+                {profile.githubDisplay}
+              </ContactItem>
             </div>
           </div>
           <p className="mt-3 max-w-[72ch] text-[12px] leading-5">

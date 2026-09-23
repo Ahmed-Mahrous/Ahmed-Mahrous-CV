@@ -33,7 +33,7 @@ bash scripts/export-pdf.sh
 - **Flutter Developer, Epic Systems** — Dec 2024 – Present
 - **Scrum Master, Epic Systems** — 16 Jul 2026 – Present
 - **Flutter Developer, Rafiqi** — 23 Aug 2026 – Present (part-time, gamified learning for primary school)
-- **Flutter Developer Intern, Slash Hub** — Oct 2024 – Present
+- **Flutter Developer Intern, Slash Hub** — Oct 2024 – Nov 2024
 - Freelance multi-vendor dog social app (Bloc + Firebase)
 - Graphic design freelance, 2020–2021
 

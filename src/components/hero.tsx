@@ -86,15 +86,32 @@ export function Hero() {
               {profile.phone}
             </Button>
           </div>
-          <div className="mt-8 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
+          <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground">
+            <span className="inline-flex items-center gap-1.5">
+              <MapPin className="size-3.5 shrink-0" />
+              {profile.location}
+            </span>
             <a
               className="inline-flex items-center gap-1.5 hover:text-foreground"
-              href={profile.github}
+              href={profile.phoneHref}
+            >
+              <Phone className="size-3.5 shrink-0" />
+              {profile.phoneDisplay}
+            </a>
+            <a
+              className="inline-flex items-center gap-1.5 hover:text-foreground"
+              href={`mailto:${profile.email}`}
+            >
+              <Mail className="size-3.5 shrink-0" />
+              {profile.email}
+            </a>
+            <a
+              className="inline-flex items-center gap-1.5 hover:text-foreground"
+              href={profile.portfolio}
               target="_blank"
               rel="noreferrer"
             >
-              <GitHubIcon className="size-4" />
-              GitHub
+              Portfolio
               <ArrowUpRight className="size-3.5" />
             </a>
             <a
@@ -107,14 +124,15 @@ export function Hero() {
               LinkedIn
               <ArrowUpRight className="size-3.5" />
             </a>
-            <a className="hover:text-foreground" href={`mailto:${profile.email}`}>
-              {profile.email}
-            </a>
             <a
-              className="whitespace-nowrap hover:text-foreground"
-              href={profile.phoneHref}
+              className="inline-flex items-center gap-1.5 hover:text-foreground"
+              href={profile.github}
+              target="_blank"
+              rel="noreferrer"
             >
-              {profile.phone}
+              <GitHubIcon className="size-4" />
+              GitHub
+              <ArrowUpRight className="size-3.5" />
             </a>
           </div>
         </div>

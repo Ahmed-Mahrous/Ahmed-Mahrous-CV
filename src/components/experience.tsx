@@ -14,7 +14,7 @@ export function Experience() {
         <p className="mt-3 max-w-2xl text-muted-foreground">
           Full-time Flutter developer at Epic Systems from December 2024, Scrum
           Master there from 16 July 2026, part-time at Rafiqi from 23 August
-          2026, and a Slash Hub internship from October 2024 — all ongoing.
+          2026, and a Slash Hub internship from October to November 2024.
         </p>
         <ol className="mt-10 space-y-6">
           {experience.map((job) => (

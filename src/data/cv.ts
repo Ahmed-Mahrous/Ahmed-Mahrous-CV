@@ -6,9 +6,13 @@ export const profile = {
   email: "ahmedmahrous768@gmail.com",
   phone: "01063321062",
   phoneHref: "tel:+201063321062",
-  phoneDisplay: "01063321062",
+  phoneDisplay: "+20 106 332 1062",
   linkedin: "https://www.linkedin.com/in/ahmedmahrous3255",
+  linkedinDisplay: "in/ahmedmahrous3255",
   github: "https://github.com/Ahmed-Mahrous",
+  githubDisplay: "Ahmed-Mahrous",
+  portfolio: "https://ahmed-mahrous.github.io/Ahmed-Mahrous-CV/",
+  portfolioDisplay: "ahmed-mahrous.github.io/Ahmed-Mahrous-CV",
   companySite: "https://www.epicsyst.com/",
   photo: "/ahmed-mahrous.png",
   pdf: "/Ahmed-Mahrous-Flutter-Developer.pdf",
@@ -39,7 +43,7 @@ export const experience: Experience[] = [
     current: true,
     bullets: [
       "Build and maintain production Flutter apps for Android and iOS across Epic’s product line and client work.",
-      "Own live-location features on TrackN for outdoor technical staff: GPS, maps, geofencing, and manager visibility.",
+      "Own live-location features on TrackN for outdoor staff: GPS, maps, geofencing, and manager visibility.",
       "Ship Cashy (POS / cash-flow), CRMNT (sales CRM and call logging), QudraaTech, Espressolab EG, Adlifiy digital signage, and the Family Doctor pair (patient + doctor) for the IML project.",
       "Integrate REST APIs, local storage, and push notifications; debug and release in Agile sprints with design and backend.",
     ],
@@ -91,8 +95,8 @@ export const experience: Experience[] = [
     type: "Internship",
     location: "Cairo, Egypt",
     start: "Oct 2024",
-    end: "Present",
-    current: true,
+    end: "Nov 2024",
+    current: false,
     bullets: [
       "Work on Slash Main and Slash Seller — Flutter e-commerce for Android, iOS, and web.",
       "Integrate REST APIs, apply Clean Architecture and Bloc / Cubit, and join Agile ceremonies.",
@@ -227,7 +231,7 @@ export const projects: Project[] = [
     featured: true,
     year: "2024 – Present",
     summary:
-      "Live-location product for outdoor technical staff. Managers see where the team is, allocate work, and respond when someone needs help.",
+      "Live-location product for outdoor staff. Managers see where the team is, allocate work, and respond when someone needs help.",
     highlights: [
       "Real-time GPS so coordinators know where technicians are without a phone call.",
       "Maps, geofencing, and field attendance.",
