@@ -58,7 +58,7 @@ export function PrintCv() {
     <div className="cv-print min-h-full bg-[oklch(0.97_0.01_90)] text-[oklch(0.22_0.02_250)]">
       <div className="no-print mx-auto flex max-w-[210mm] items-center justify-between px-4 py-4">
         <p className="text-sm text-muted-foreground">
-          Download the PDF, or print this page from the browser.
+          Download the PDF or DOCX, or print this page from the browser.
         </p>
         <div className="flex gap-2">
           <Button
@@ -69,6 +69,16 @@ export function PrintCv() {
           >
             <Download data-icon="inline-start" />
             Download PDF
+          </Button>
+          <Button
+            variant="outline"
+            nativeButton={false}
+            render={
+              <a href={withBasePath("/Ahmed-Mahrous-Flutter-Developer.docx")} download />
+            }
+          >
+            <Download data-icon="inline-start" />
+            Download DOCX
           </Button>
           <Button variant="outline" onClick={() => window.print()}>
             <Printer data-icon="inline-start" />
@@ -84,6 +94,9 @@ export function PrintCv() {
           </h1>
           <p className="mt-1 text-base font-medium text-[oklch(0.42_0.08_230)]">
             {profile.title}
+          </p>
+          <p className="mt-0.5 text-[12px] text-black/70">
+            Objective: {profile.objective}
           </p>
           <div className="mt-3 space-y-1.5 border-t border-black/10 pt-2.5 text-[11px] leading-snug">
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -119,13 +132,19 @@ export function PrintCv() {
               </ContactItem>
             </div>
           </div>
-          <p className="mt-3 max-w-[72ch] text-[12px] leading-5">
-            {profile.summary}
-          </p>
         </header>
 
         <section className="mt-4">
-          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold tracking-[0.16em] uppercase">
+          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold uppercase">
+            Professional Summary
+          </h2>
+          <p className="mt-2 max-w-[72ch] text-[12px] leading-5">
+            {profile.summary}
+          </p>
+        </section>
+
+        <section className="mt-4">
+          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold uppercase">
             Experience
           </h2>
           {experience.map((job) => (
@@ -155,7 +174,7 @@ export function PrintCv() {
         </section>
 
         <section className="mt-4">
-          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold tracking-[0.16em] uppercase">
+          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold uppercase">
             Projects
           </h2>
           {projects.map((project) => (
@@ -182,7 +201,7 @@ export function PrintCv() {
         </section>
 
         <section className="print-only-break mt-4">
-          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold tracking-[0.16em] uppercase">
+          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold uppercase">
             Skills
           </h2>
           <div className="mt-2 space-y-1">
@@ -195,43 +214,43 @@ export function PrintCv() {
           </div>
         </section>
 
-        <section className="print-only-break mt-4 grid gap-4 sm:grid-cols-[1fr_1.4fr_0.8fr]">
-          <div>
-            <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold tracking-[0.16em] uppercase">
-              Education
-            </h2>
-            {education.map((item) => (
-              <div key={item.school} className="mt-2">
-                <p className="font-semibold">{item.degree}</p>
-                <p>
-                  {item.school} · {item.years}
-                </p>
-                <p>{item.detail}</p>
-              </div>
-            ))}
-          </div>
-          <div>
-            <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold tracking-[0.16em] uppercase">
-              Courses
-            </h2>
-            <ul className="mt-2 list-disc pl-4">
-              {courses.map((item) => (
-                <li key={item.name}>
-                  {item.name} · {item.issuer}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold tracking-[0.16em] uppercase">
-              Languages
-            </h2>
-            {languages.map((item) => (
-              <p key={item.name} className="mt-2">
-                {item.name} · {item.level}
+        <section className="print-only-break mt-4">
+          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold uppercase">
+            Education
+          </h2>
+          {education.map((item) => (
+            <div key={item.school} className="mt-2">
+              <p className="font-semibold">{item.degree}</p>
+              <p>
+                {item.school} · {item.years}
               </p>
+              <p>{item.detail}</p>
+            </div>
+          ))}
+        </section>
+
+        <section className="print-only-break mt-4">
+          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold uppercase">
+            Courses
+          </h2>
+          <ul className="mt-2 list-disc pl-4">
+            {courses.map((item) => (
+              <li key={item.name}>
+                {item.name} · {item.issuer}
+              </li>
             ))}
-          </div>
+          </ul>
+        </section>
+
+        <section className="print-only-break mt-4">
+          <h2 className="border-b border-black/15 pb-1 text-[11px] font-semibold uppercase">
+            Languages
+          </h2>
+          {languages.map((item) => (
+            <p key={item.name} className="mt-2">
+              {item.name} · {item.level}
+            </p>
+          ))}
         </section>
       </article>
     </div>

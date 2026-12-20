@@ -12,8 +12,10 @@ export function Skills() {
           What I work with
         </h2>
         <p className="mt-3 max-w-2xl text-muted-foreground">
-          Production Flutter stack from Epic Systems and Rafiqi, plus Firebase,
-          live location, and the design skills I still use on freelance work.
+          Flutter and Dart for production Android and iOS apps, including Epic
+          Systems and earlier Rafiqi work, listed separately from native Android
+          work in Kotlin and Jetpack Compose on FreshMart HyperMarket. Scrum
+          stays complementary to delivery.
         </p>
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((group) => (

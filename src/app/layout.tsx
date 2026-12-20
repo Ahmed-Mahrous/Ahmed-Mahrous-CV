@@ -18,9 +18,9 @@ const mono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ahmed Mahrous · Flutter Developer",
+  title: "Ahmed Mahrous · Flutter Developer | Mobile Engineering",
   description:
-    "CV and portfolio of Ahmed Mahrous, Flutter developer at Epic Systems. TrackN, Rafiqi, Cashy, Slash Hub, and more.",
+    "CV and portfolio of Ahmed Mahrous, Flutter developer at Epic Systems. Production Android and iOS apps, native Kotlin HyperMarket, TrackN, Rafiqi, and Cashy.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

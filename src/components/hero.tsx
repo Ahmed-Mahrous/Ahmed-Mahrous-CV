@@ -32,7 +32,7 @@ export function Hero() {
           <div className="mb-5 flex flex-wrap items-center gap-2">
             <Badge variant="secondary" className="gap-1.5 font-normal">
               <span className="size-1.5 rounded-full bg-primary" />
-              Open to Flutter roles
+              Open to mobile engineering roles
             </Badge>
             <Badge variant="outline" className="font-normal">
               <MapPin className="size-3" />
@@ -47,6 +47,9 @@ export function Hero() {
           </h1>
           <p className="mt-3 max-w-xl text-lg text-muted-foreground">
             {profile.headline}
+          </p>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Objective: {profile.objective}
           </p>
           <p className="mt-6 max-w-2xl text-base leading-7 text-pretty text-foreground/85">
             {profile.summary}
@@ -65,6 +68,17 @@ export function Hero() {
             >
               <Download data-icon="inline-start" />
               Download PDF
+            </Button>
+            <Button
+              size="lg"
+              variant="outline"
+              nativeButton={false}
+              render={
+                <a href={withBasePath("/Ahmed-Mahrous-Flutter-Developer.docx")} download />
+              }
+            >
+              <Download data-icon="inline-start" />
+              Download DOCX
             </Button>
             <Button
               size="lg"
@@ -148,8 +162,10 @@ export function Hero() {
               className="relative aspect-square w-full rounded-3xl border border-border object-cover shadow-2xl"
             />
             <div className="absolute -bottom-4 left-4 right-4 rounded-xl border border-border/80 bg-card/90 p-3 text-sm shadow-lg backdrop-blur">
-              <p className="font-medium">Epic Systems · Rafiqi</p>
-              <p className="text-muted-foreground">Flutter · Scrum Master</p>
+              <p className="font-medium">Epic Systems</p>
+              <p className="text-muted-foreground">
+                Flutter · Kotlin · Scrum Master
+              </p>
             </div>
           </div>
         </div>

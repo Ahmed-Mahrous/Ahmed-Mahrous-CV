@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 export const metadata: Metadata = {
   title: "CV · Ahmed Mahrous",
   description:
-    "Printable CV for Ahmed Mahrous, Flutter developer at Epic Systems.",
+    "Printable ATS CV for Ahmed Mahrous, Flutter Developer | Mobile Engineering.",
 };
 
 export default function CvPage() {

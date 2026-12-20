@@ -1,7 +1,9 @@
 export const profile = {
   name: "Ahmed Mahrous",
-  title: "Flutter Developer",
-  headline: "Flutter Developer & Scrum Master @ Epic Systems · Part-time @ Rafiqi",
+  title: "Flutter Developer | Mobile Engineering",
+  objective: "Aspiring Mobile Technical Lead",
+  headline:
+    "Flutter Developer at Epic Systems · Scrum Master",
   location: "Cairo, Egypt",
   email: "ahmedmahrous768@gmail.com",
   phone: "01063321062",
@@ -16,8 +18,9 @@ export const profile = {
   companySite: "https://www.epicsyst.com/",
   photo: "/ahmed-mahrous.png",
   pdf: "/Ahmed-Mahrous-Flutter-Developer.pdf",
+  docx: "/Ahmed-Mahrous-Flutter-Developer.docx",
   summary:
-    "Flutter developer and Scrum Master with production experience across Android and iOS. Currently a software engineer at Epic Systems, where I also serve as Scrum Master, and a part-time engineer at Rafiqi on a gamified learning platform for primary-school students. Builds with Bloc, clean architecture, Firebase, and REST APIs, and uses vibe coding in Cursor and Claude to move from idea to working software quickly without dropping code quality.",
+    "Mobile engineer with 2+ years of experience shipping Flutter applications for Android and iOS. Develops and supports production products at Epic Systems, including TrackN live location, Cashy POS, and CRMNT call-log sync, and resolves defects in released builds. Applies Dart, Bloc, clean architecture, and REST APIs, and facilitates Scrum as Scrum Master while continuing hands-on development. Builds native Android features in Kotlin and Jetpack Compose, as shown in FreshMart HyperMarket.",
 };
 
 export type Experience = {
@@ -42,10 +45,11 @@ export const experience: Experience[] = [
     end: "Present",
     current: true,
     bullets: [
-      "Build and maintain production Flutter apps for Android and iOS across Epic’s product line and client work.",
+      "Build and maintain production Flutter apps for Android and iOS across Epic Systems products and client work.",
       "Own live-location features on TrackN for outdoor staff: GPS, maps, geofencing, and manager visibility.",
-      "Ship Cashy (POS / cash-flow), CRMNT (sales CRM and call logging), QudraaTech, Espressolab EG, Adlifiy digital signage, and the Family Doctor pair (patient + doctor) for the IML project.",
-      "Integrate REST APIs, local storage, and push notifications; debug and release in Agile sprints with design and backend.",
+      "Implement and debug mobile flows on Cashy (POS and cash-flow), CRMNT (sales CRM and call-log sync), QudraaTech, Espressolab EG, Adlifiy digital signage, and the Family Doctor patient and doctor apps.",
+      "Integrate REST APIs, local storage, and push notifications; investigate production defects and ship fixes with design and backend in Agile sprints.",
+      "Continue Flutter delivery while serving as Scrum Master from 16 July 2026. Also worked part-time at Rafiqi from 23 August 2026 to December 2026.",
     ],
     stack: [
       "Flutter",
@@ -61,15 +65,15 @@ export const experience: Experience[] = [
   {
     role: "Scrum Master",
     company: "Epic Systems",
-    type: "Full-time",
+    type: "Full-time, alongside Flutter development",
     location: "Zamalek, Cairo, Egypt",
     start: "16 Jul 2026",
     end: "Present",
     current: true,
     bullets: [
-      "Serve as Scrum Master for the Epic Systems product team from 16 July 2026, alongside Flutter development.",
+      "Serve as Scrum Master for the Epic Systems product team from 16 July 2026, in addition to the Flutter Developer role.",
       "Facilitate sprint planning, daily stand-ups, reviews, and retrospectives, and keep delivery aligned with sprint goals.",
-      "Remove impediments, protect focus time, and coordinate Flutter, design, and backend so work reaches production on cadence.",
+      "Remove impediments and coordinate Flutter, design, and backend so work reaches production on cadence.",
       "Coach the team on Scrum practices, backlog refinement, and continuous improvement.",
     ],
     stack: ["Scrum", "Agile", "Sprint planning", "Facilitation", "Jira"],
@@ -77,30 +81,31 @@ export const experience: Experience[] = [
   {
     role: "Flutter Developer",
     company: "Rafiqi",
-    type: "Part-time",
+    type: "Part-time, overlapped Epic Systems",
     location: "Egypt · Remote",
-    start: "Aug 2026",
-    end: "Present",
-    current: true,
+    start: "23 Aug 2026",
+    end: "Dec 2026",
+    current: false,
     bullets: [
-      "Part-time from 23 August 2026 on Rafiqi, a gamified learning product for primary-school students.",
-      "Build the two Flutter apps in the Rafiqi suite: the student learning app and the teacher companion for lessons, progress, and classroom follow-up.",
-      "Turn curriculum into games, quizzes, streaks, and rewards so kids stay in the lesson instead of bouncing off a textbook screen.",
+      "Part-time Flutter developer from 23 August 2026 to December 2026 on Rafiqi, a gamified learning product for primary-school students.",
+      "Built the two Flutter apps in the Rafiqi suite: the student learning app and the teacher companion for lessons, progress, and classroom follow-up.",
+      "Turned curriculum into games, quizzes, streaks, and rewards so students could stay in the lesson flow.",
     ],
     stack: ["Flutter", "Dart", "Bloc", "Gamification", "REST APIs"],
   },
   {
     role: "Flutter Developer Intern",
     company: "Slash Hub",
-    type: "Internship",
+    type: "Internship, completed",
     location: "Cairo, Egypt",
     start: "Oct 2024",
     end: "Nov 2024",
     current: false,
     bullets: [
-      "Work on Slash Main and Slash Seller — Flutter e-commerce for Android, iOS, and web.",
-      "Integrate REST APIs, apply Clean Architecture and Bloc / Cubit, and join Agile ceremonies.",
-      "Debug, test, and keep shopper and seller flows stable across devices.",
+      "Completed a Flutter internship from October to November 2024; this role is closed.",
+      "Worked on Slash Main and Slash Seller, Flutter e-commerce apps for Android, iOS, and web.",
+      "Integrated REST APIs, applied Clean Architecture and Bloc / Cubit, and joined Agile ceremonies.",
+      "Debugged, tested, and kept shopper and seller flows stable across devices.",
     ],
     stack: [
       "Flutter",
@@ -119,7 +124,7 @@ export const experience: Experience[] = [
     end: "2024",
     current: false,
     bullets: [
-      "Built a multi-vendor Flutter app for dogs so each dog’s friends can connect — a social marketplace where pets (and their people) find each other.",
+      "Built a multi-vendor Flutter app so each dog’s friends can connect — a social marketplace for pets and their people.",
       "Used Bloc for state and Firebase as the backend: auth, profiles, listings, and realtime connections between dogs.",
     ],
     stack: ["Flutter", "Bloc", "Firebase"],
@@ -134,7 +139,7 @@ export const experience: Experience[] = [
     current: false,
     bullets: [
       "Designed logos, banners, and visual systems for digital products.",
-      "Carried that craft into later Flutter work — icons, storefront imagery, and UI that is not a default Material template.",
+      "Carried that craft into later Flutter work: icons, storefront imagery, and UI beyond a default Material template.",
     ],
     stack: ["Branding", "UI / UX", "Visual design"],
   },
@@ -156,6 +161,36 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "freshmart-hypermarket",
+    name: "FreshMart HyperMarket",
+    company: "Personal · Native Android",
+    category: "freelance",
+    featured: true,
+    year: "2026",
+    summary:
+      "Self-directed native Android shopping app written in Kotlin with Jetpack Compose.",
+    highlights: [
+      "Jetpack Compose UI with Material 3, Navigation Compose, and a single-activity architecture.",
+      "StoreViewModel with StateFlow for catalog search, cart, favorites, checkout, and order history.",
+      "On-device persistence with SharedPreferences; unit tests cover subtotal and free-delivery pricing.",
+    ],
+    stack: [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android SDK",
+      "ViewModel",
+      "StateFlow",
+      "Navigation Compose",
+      "Material 3",
+    ],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/Ahmed-Mahrous/HyperMarket",
+      },
+    ],
+  },
+  {
     slug: "quick-cart",
     name: "QuickCart",
     company: "Personal",
@@ -163,11 +198,11 @@ export const projects: Project[] = [
     featured: true,
     year: "2024",
     summary:
-      "Self-directed e-commerce Flutter app built to practice production patterns — architecture, auth, maps, and a designed storefront rather than a tutorial clone.",
+      "Self-directed e-commerce Flutter app built to practice production patterns: architecture, auth, maps, and a designed storefront.",
     highlights: [
       "Clean Architecture with Cubit, Dio, and SOLID structure.",
       "Firebase Auth plus Google sign-in.",
-      "Geolocator and geocoding, localization, and custom branding from my design work.",
+      "Geolocator and geocoding, localization, and custom branding from earlier design work.",
     ],
     stack: [
       "Flutter",
@@ -189,7 +224,7 @@ export const projects: Project[] = [
     featured: true,
     year: "2024",
     summary:
-      "Multi-vendor Flutter app where dogs (and their people) connect. Vendors list services and products; each dog can make friends and keep those connections in one place.",
+      "Multi-vendor Flutter app where dogs and their people connect. Vendors list services and products; each dog can make friends and keep those connections in one place.",
     highlights: [
       "Social graph so a dog’s friends can find and connect with other dogs.",
       "Multi-vendor catalog for pet services and products.",
@@ -217,10 +252,6 @@ export const projects: Project[] = [
         label: "Google Play",
         href: "https://play.google.com/store/apps/details?id=com.epicsystems.cashy",
       },
-      {
-        label: "Product page",
-        href: "https://epicsyst.com/cashy-details.php",
-      },
     ],
   },
   {
@@ -233,7 +264,7 @@ export const projects: Project[] = [
     summary:
       "Live-location product for outdoor staff. Managers see where the team is, allocate work, and respond when someone needs help.",
     highlights: [
-      "Real-time GPS so coordinators know where technicians are without a phone call.",
+      "Real-time GPS so coordinators know where staff are without a phone call.",
       "Maps, geofencing, and field attendance.",
       "Offline-tolerant location updates with background sync.",
     ],
@@ -250,10 +281,6 @@ export const projects: Project[] = [
       {
         label: "Google Play",
         href: "https://play.google.com/store/apps/details?id=com.epicsyst.trackn",
-      },
-      {
-        label: "Product page",
-        href: "https://epicsyst.com/track-details.php",
       },
     ],
   },
@@ -331,7 +358,6 @@ export const projects: Project[] = [
         label: "Google Play",
         href: "https://play.google.com/store/apps/details?id=com.EpicSystems.qudrat",
       },
-      { label: "Qudraat", href: "https://qudraat.com" },
     ],
   },
   {
@@ -349,12 +375,6 @@ export const projects: Project[] = [
       "Release-ready UI for café staff and guests.",
     ],
     stack: ["Flutter", "REST APIs", "Bloc"],
-    links: [
-      {
-        label: "Google Play",
-        href: "https://play.google.com/store/apps/details?id=com.epicsystems.espressolab",
-      },
-    ],
   },
   {
     slug: "adlifiy",
@@ -379,7 +399,7 @@ export const projects: Project[] = [
     company: "Rafiqi",
     category: "rafiqi",
     featured: true,
-    year: "2026 – Present",
+    year: "Aug 2026 – Dec 2026",
     summary:
       "Gamified learning app for primary-school students: lessons become games, quizzes, and streaks instead of a static homework PDF.",
     highlights: [
@@ -396,7 +416,7 @@ export const projects: Project[] = [
     company: "Rafiqi",
     category: "rafiqi",
     featured: true,
-    year: "2026 – Present",
+    year: "Aug 2026 – Dec 2026",
     summary:
       "Companion Flutter app for teachers: assign lessons, watch class progress, and follow up on the same gamified curriculum the students play.",
     highlights: [
@@ -410,32 +430,51 @@ export const projects: Project[] = [
 
 export const skillGroups = [
   {
-    title: "Mobile",
+    title: "Flutter / Dart",
     items: [
       "Flutter",
       "Dart",
-      "Android",
-      "iOS",
+      "Bloc",
+      "Cubit",
       "Flutter Web",
       "Responsive UI",
       "Custom widgets",
+      "Localization (AR / EN)",
     ],
   },
   {
-    title: "Architecture & state",
+    title: "Android native",
+    items: [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android SDK",
+      "ViewModel",
+      "StateFlow",
+      "Navigation Compose",
+      "Material 3",
+      "SharedPreferences",
+    ],
+  },
+  {
+    title: "Mobile platforms",
+    items: [
+      "Android (Flutter and native Kotlin)",
+      "iOS (Flutter builds)",
+    ],
+  },
+  {
+    title: "Architecture and state",
     items: [
       "Clean Architecture",
       "MVVM",
       "SOLID",
       "OOP",
-      "Bloc",
-      "Cubit",
       "Provider",
       "GetX",
     ],
   },
   {
-    title: "Data & backend",
+    title: "Data and backend",
     items: [
       "REST APIs",
       "Dio",
@@ -448,7 +487,7 @@ export const skillGroups = [
     ],
   },
   {
-    title: "Location, CRM & media",
+    title: "Location, CRM and media",
     items: [
       "Geolocator",
       "Maps",
@@ -460,25 +499,24 @@ export const skillGroups = [
     ],
   },
   {
-    title: "AI-assisted development",
+    title: "Quality and delivery",
     items: [
-      "Vibe coding",
-      "Cursor",
-      "Claude",
-      "Agentic workflows",
-      "AI code review",
-    ],
-  },
-  {
-    title: "Quality & delivery",
-    items: [
-      "Git & GitHub",
+      "Git and GitHub",
       "Agile / Scrum",
       "Scrum Master",
       "Sprint planning",
       "Debugging",
+      "Production troubleshooting",
       "Error handling",
-      "Localization (AR / EN)",
+    ],
+  },
+  {
+    title: "AI-assisted development",
+    items: [
+      "Cursor",
+      "Claude",
+      "Agentic workflows",
+      "AI code review",
     ],
   },
   {

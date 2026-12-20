@@ -125,8 +125,9 @@ function ProjectsList({ filter }: { filter: ProjectFilter }) {
         </h2>
         <p className="mt-3 max-w-2xl text-muted-foreground">
           TrackN, Cashy, CRMNT, Family Doctor, QudraaTech, Espressolab EG, and
-          Adlifiy at Epic Systems; two Rafiqi learning apps; QuickCart and the
-          dog social marketplace on the side.
+          Adlifiy at Epic Systems; two Rafiqi learning apps; FreshMart
+          HyperMarket in native Kotlin; QuickCart and the dog social
+          marketplace on the side.
         </p>
         <div className="mt-8 flex flex-wrap gap-2" aria-label="Filter projects">
           {filters.map((item) => {

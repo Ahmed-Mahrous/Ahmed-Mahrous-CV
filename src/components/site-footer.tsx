@@ -9,8 +9,8 @@ export function SiteFooter() {
         <div>
           <p className="font-heading text-2xl tracking-tight">{profile.name}</p>
           <p className="mt-1 text-sm text-muted-foreground">
-            Flutter developer and Scrum Master in {profile.location}. Epic
-            Systems · Rafiqi.{" "}
+            Flutter Developer | Mobile Engineering in {profile.location}. Epic
+            Systems.{" "}
             <a className="underline-offset-2 hover:underline" href={profile.phoneHref}>
               {profile.phone}
             </a>

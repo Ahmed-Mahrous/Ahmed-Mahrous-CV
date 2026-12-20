@@ -24,7 +24,7 @@ export function SiteHeader() {
         <Link href="/" className="text-sm font-semibold tracking-tight">
           Ahmed Mahrous
           <span className="ml-2 hidden text-muted-foreground sm:inline">
-            Flutter Developer
+            Flutter Developer | Mobile Engineering
           </span>
         </Link>
         <nav className="flex items-center gap-1">
