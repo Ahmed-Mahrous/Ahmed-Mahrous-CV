@@ -10,7 +10,7 @@ import {
   profile,
   projects,
   skillGroups,
-} from "../src/data/cv.ts";
+} from "../src/data/cv";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outFile = join(root, "public", "Ahmed-Mahrous-Flutter-Developer.docx");
